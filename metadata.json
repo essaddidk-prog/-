@@ -1,0 +1,8 @@
+{
+  "name": "Remix Moroccodyssée رحلة المغرب",
+  "description": "An interactive cultural and educational app celebrating Moroccan heritage, history, and craftsmanship for students and World Cup visitors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
